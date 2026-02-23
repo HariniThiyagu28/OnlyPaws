@@ -7,12 +7,13 @@
       href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
       rel="stylesheet"
     />
+
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <link rel="stylesheet" href="styles.css" />
-    <title>Web Design Mastery | Pet Place</title>
+    <title>OnlyPaws | Where every paw has a story </title>
   </head>
   <body>
     <nav>
@@ -20,8 +21,8 @@
         <div class="nav__logo">
           <img src="assets/logo.png" alt="Logo Image" class="logo-img" />
           <div class="logo-text">
-          <a href="#">Only Paws</a>
-          <span class="logo-tagline">-Where every paw has a story</span>    
+          <a href="#">OnlyPaws</a>
+          <span class="logo-tagline">Where every paw has a story</span>    
           </div>     
          </div>      
         <div class="nav__menu__btn" id="menu-btn">
@@ -34,7 +35,7 @@
         <li><a href="#store" class="active">Store</a></li>
         <li><a href="#service" class="active">Services</a></li>
         <li><a href="#contact" class="active">Contact</a></li>
-        <li><a href="adopt.html" class="active" target="_blank">Adopt🤔?</a></li>
+        <li><a href="adopt.html" class="active" target="_blank">Adopt?</a></li>
 
       </ul>
     </nav>
@@ -180,7 +181,8 @@
           </div>
           <div class="product__card">
             <img src="assets/product-2.jpg" alt="product" />
-            <h4>Pet Accessories</h4>
+            <br/>
+                      <h4>Pet Accessories</h4>
             <p>
               Explore our range of stylish and functional accessories for your
               furry friends.
@@ -346,8 +348,8 @@
           <div class="footer__logo">
               <img src="assets/logo.png" alt="Logo Image" class="logo-img" />
               <div class="logo-text">
-              <a href="#">Only Paws</a>
-              <span class="logo-tagline">-Where every paw has a story</span>    
+              <a href="#">OnlyPaws</a>
+              <span class="logo-tagline">Where every paw has a story</span>    
           </div>
             </div>
             
@@ -397,28 +399,28 @@
           <h4>Follow Us</h4>
           <ul class="footer__socials">
             <li>
-              <a href="#"><i class="ri-facebook-fill"></i></a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                <i class="ri-facebook-fill"></i></a>
             </li>
             <li>
-              <a href="#"><i class="ri-twitter-fill"></i></a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                <i class="ri-twitter-fill"></i></a>
             </li>
             <li>
-              <a href="#"><i class="ri-youtube-fill"></i></a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+                <i class="ri-youtube-fill"></i></a>
             </li>
+            
             <li>
-              <a href="#"><i class="ri-pinterest-line"></i></a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <i class="ri-instagram-line"></i></a>
             </li>
-            <li>
-              <a href="#"><i class="ri-instagram-line"></i></a>
-            </li>
-            <li>
-              <a href="#"><i class="ri-tiktok-fill"></i></a>
-            </li>
+            
           </ul>
         </div>
       </div>
       <div class="footer__bar">
-        Copyright © 2025 Web Design Mastery. All rights reserved. Sona College of technology.
+        Copyright © 2025 OnlyPaws | Sona College of technology.
       </div>
     </footer>
 
@@ -430,8 +432,9 @@
     <!-- Chatbot Button -->
 <div id="chatbotButton" onclick="toggleChatbot()" 
 style="position: fixed; bottom: 20px; right: 20px; 
-       background-color: #734F96 ; color: white; 
-       padding: 12px 14px; border-radius: 12px; 
+                      background-color: rgb(108, 108, 173);
+                      color: white; 
+       padding: 12px 14px; border-radius: 30px; 
        cursor: pointer; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
        font-weight: bold; font-size: 14px;">
 Chat
@@ -483,48 +486,49 @@ Chat
         let response = "Sorry, I don't understand that.";
     
         if (input.includes("adopt")) {
-      response = "You can adopt a pet by visiting the 'Store' section and clicking 'Adopt Me'.";
-    } else if (input.includes("services")) {
-      response = "We offer grooming, vaccination, boarding, and emergency care services!";
-    } else if (input.includes("contact")) {
-      response = "You can contact us through the form in the Contact section.";
-    } else if (input.includes("hello")) {
-      response = "Hello! How can I assist you today?";
-    } else if (input.includes("pet care")) {
-      response = "We offer expert advice on pet care, including feeding, grooming, and exercise tips!";
-    } else if (input.includes("help")) {
-      response = "How can I help you? You can ask me about adoption, services, or anything related to pets!";
-    } else if (input.includes("store")) {
-      response = "Visit our Store section to see available pets and products for your furry friends!";
-    } else if (input.includes("where are you located")) {
-      response = "We are located in the heart of the city, right next to the park! You can find us on the map.";
-    } else if (input.includes("hours")) {
-      response = "Our store is open from 9 AM to 7 PM, Monday through Saturday.";
-    } else if (input.includes("dog")) {
-      response = "We have a variety of dogs available for adoption, from puppies to adults. Check out our store!";
-    } else if (input.includes("cat")) {
-      response = "Looking for a cat? We have many lovely cats waiting for their forever homes!";
-    } else if (input.includes("what pets do you have")) {
-      response = "We have a wide range of pets including dogs, cats, birds, and small animals like rabbits and guinea pigs!";
-    } else if (input.includes("payment")) {
-      response = "We accept various forms of payment, including credit cards, debit cards, and online transfers.";
-    } else if (input.includes("adopt a dog")) {
-      response = "You can adopt a dog by browsing through the 'Store' section and selecting your preferred breed.";
-    } else if (input.includes("adopt a cat")) {
-      response = "You can adopt a cat by visiting the 'Store' section and clicking 'Adopt Me' on the cat's profile!";
-    } else if (input.includes("why adopt")) {
-      response = "Adopting is a great way to provide a loving home to a pet in need. You give them a second chance at life!";
-    } else if (input.includes("benefits of adopting")) {
-      response = "Adopting a pet helps reduce the stray population, provides a loving home, and saves a life!";
-    } else if (input.includes("foster")) {
-      response = "Yes, we offer foster programs. You can temporarily care for a pet before they find their forever home.";
-    } else if (input.includes("vaccination")) {
-      response = "We provide vaccination services for all pets. It's important to keep your pet up to date on vaccinations!";
-    } else if (input.includes("grooming")) {
-      response = "Our grooming services include bathing, haircuts, nail trimming, and more. Let us pamper your pet!";
-    } else if (input.includes("boarding")) {
-      response = "We offer boarding services for pets, so you can travel without worry. Your pet will be in safe hands!";
-    }
+  response = '🐾 You can explore pets by clicking <u><a href="adopt.html">Adopt</a></u>.';
+} else if (input.includes("services")) {
+  response = "💅 We offer grooming, vaccination, boarding, and emergency care services! 🐶<br>Let us take care of your furry friends.";
+} else if (input.includes("contact")) {
+  response = "📞 You can contact us through the form in the Contact section.<br>We’d love to hear from you!";
+} else if (input.includes("hello")) {
+  response = "👋 Hello! How can I assist you today?";
+} else if (input.includes("pet care")) {
+  response = "🐕 We offer expert advice on pet care,<br>including feeding, grooming, and exercise tips!";
+} else if (input.includes("help")) {
+  response = "🤔 How can I help you?<br>You can ask me about adoption, services, or anything related to pets!";
+} else if (input.includes("store")) {
+  response = "🛍️ Visit our Store section to see available pets<br>and products for your furry friends!";
+} else if (input.includes("where are you located")) {
+  response = "📍 We are located in the heart of the city,<br>right next to the park! You can find us on the map.";
+} else if (input.includes("hours")) {
+  response = "⏰ Our store is open from 9 AM to 7 PM,<br>Monday through Saturday.";
+} else if (input.includes("dog")) {
+  response = "🐶 We have a variety of dogs available for adoption,<br>from puppies to adults. Check out our Adoption site!";
+} else if (input.includes("cat")) {
+  response = "🐱 Looking for a cat?<br>We have many lovely cats waiting for their forever homes!";
+} else if (input.includes("what pets do you have")) {
+  response = "🐾 We have a wide range of pets including dogs, cats, birds,<br>and small animals like rabbits and guinea pigs!";
+} else if (input.includes("payment")) {
+  response = "💳 We accept various forms of payment,<br>including credit cards, debit cards, and online transfers.";
+} else if (input.includes("adopt a dog")) {
+  response = "🐕‍🦺 You can adopt a dog by browsing through the 'Store' section<br>and selecting your preferred breed.";
+} else if (input.includes("adopt a cat")) {
+  response = "🐈 You can adopt a cat by visiting the 'Store' section<br>and clicking 'Adopt Me' on the cat's profile!";
+} else if (input.includes("why adopt")) {
+  response = "❤️ Adopting is a great way to provide a loving home to a pet in need.<br>You give them a second chance at life!";
+} else if (input.includes("benefits of adopting")) {
+  response = "🌟 Adopting a pet helps reduce the stray population,<br>provides a loving home, and saves a life!";
+} else if (input.includes("foster")) {
+  response = "🏡 Yes, we offer foster programs.<br>You can temporarily care for a pet before they find their forever home.";
+} else if (input.includes("vaccination")) {
+  response = "💉 We provide vaccination services for all pets.<br>It's important to keep your pet up to date on vaccinations!";
+} else if (input.includes("grooming")) {
+  response = "🧼 Our grooming services include bathing, haircuts, nail trimming, and more.<br>Let us pamper your pet!";
+} else if (input.includes("boarding")) {
+  response = "🛏️ We offer boarding services for pets,<br>so you can travel without worry. Your pet will be in safe hands!";
+}
+
     
 
         chatbox.innerHTML += `<p><strong>You:</strong> ${input}</p>`;
@@ -546,7 +550,8 @@ Chat
       }
     </script>
     
-    
+    <script src="https://unpkg.com/scrollreveal"></script>
+
   
   </body>
 </html>

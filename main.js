@@ -13,6 +13,8 @@ navLinks.addEventListener("click", (e) => {
   if (e.target.tagName === "A") {
     navLinks.classList.remove("open");
     menuBtnIcon.setAttribute("class", "ri-menu-line");
+    document.body.style.overflow = "auto";
+
   }
 });
 
@@ -28,15 +30,15 @@ ScrollReveal().reveal(".header__content h4", {
 });
 ScrollReveal().reveal(".header__content h1", {
   ...scrollRevealOption,
-  delay: 500,
+  delay: 400,
 });
 ScrollReveal().reveal(".header__content h2", {
   ...scrollRevealOption,
-  delay: 1000,
+  delay: 600,
 });
 ScrollReveal().reveal(".header__content p", {
   ...scrollRevealOption,
-  delay: 1500,
+  delay: 700,
 });
 ScrollReveal().reveal(".header__btn", {
   ...scrollRevealOption,
@@ -45,31 +47,53 @@ ScrollReveal().reveal(".header__btn", {
 
 ScrollReveal().reveal(".intro__card", {
   ...scrollRevealOption,
-  interval: 500,
+  interval: 300,
 });
 
-ScrollReveal().reveal(
-  ".about__row:nth-child(3) .about__image img, .about__row:nth-child(5) .about__image img",
-  {
+// REVEAL every .about__row dynamically with alternating directions
+document.querySelectorAll(".about__row").forEach((row, index) => {
+  ScrollReveal().reveal(row, {
     ...scrollRevealOption,
-    origin: "left",
-  }
-);
-ScrollReveal().reveal(".about__row:nth-child(4) .about__image img", {
-  ...scrollRevealOption,
-  origin: "right",
+    origin: index % 2 === 0 ? "left" : "right",
+    reset: false,
+    opacity: 0,
+    scale: 1,
+  });
 });
+
+// Close the menu when clicking anywhere outside or scrolling
+document.addEventListener("click", (event) => {
+  const isClickInsideMenu = navLinks.contains(event.target);
+  const isMenuBtn = menuBtn.contains(event.target);
+
+  if (!isClickInsideMenu && !isMenuBtn && navLinks.classList.contains("open")) {
+    navLinks.classList.remove("open");
+    menuBtnIcon.setAttribute("class", "ri-menu-line");
+    document.body.style.overflow = "auto";
+  }
+});
+
+window.addEventListener("scroll", () => {
+  if (navLinks.classList.contains("open")) {
+    navLinks.classList.remove("open");
+    menuBtnIcon.setAttribute("class", "ri-menu-line");
+    document.body.style.overflow = "auto";
+  }
+});
+
+
+
 ScrollReveal().reveal(".about__content span", {
   ...scrollRevealOption,
-  delay: 500,
+  delay: 300,
 });
 ScrollReveal().reveal(".about__content h4", {
   ...scrollRevealOption,
-  delay: 1000,
+  delay: 500,
 });
 ScrollReveal().reveal(".about__content p", {
   ...scrollRevealOption,
-  delay: 1500,
+  delay: 700,
 });
 
 ScrollReveal().reveal(".product__card", {
@@ -79,7 +103,7 @@ ScrollReveal().reveal(".product__card", {
 
 ScrollReveal().reveal(".service__card", {
   duration: 1000,
-  interval: 500,
+  interval: 400,
 });
 
 const swiper = new Swiper(".swiper", {
@@ -111,5 +135,5 @@ const swiper = new Swiper(".swiper", {
 
 ScrollReveal().reveal(".instagram__grid img", {
   duration: 1000,
-  interval: 500,
+  interval: 400,
 });
